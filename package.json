@@ -53,7 +53,7 @@
     "multer": "^2.5.0",
     "nodemailer": "^10.1.7",
     "sanitize-html": "^2.18.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/node": "^26.6.5",
